@@ -3,6 +3,7 @@ message: "If you use or adapt this guide, please cite it."
 type: software
 title: "New Linux VPS? Do this. A step-by-step hardening guide for fresh Ubuntu, Debian and Rocky/Alma VPSes"
 version: "1.0.0"
+doi: "10.5281/zenodo.24710498"
 date-released: "2026-12-01"
 authors:
   - family-names: "Singh"
